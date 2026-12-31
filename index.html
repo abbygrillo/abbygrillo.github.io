@@ -85,9 +85,8 @@
                     <p>
                         My technical background spans both
                         <strong>hardware and software development</strong>,
-                        including mechanical design, robot kinematics and control,
-                        computational modeling, algorithm development,
-                        design optimization, and system integration.
+                        including mechanical design, system integration, robot kinematics and control,
+                        computational modeling, algorithm development, and design optimization. 
                         I enjoy both the computational and hands-on aspects
                         of engineering, bringing hardware and software
                         together to build functional robotic systems.
@@ -162,7 +161,7 @@
                         </p>
 
                         <p class="tools">
-                            SolidWorks · ANSYS · AutoCAD · CATIA
+                            SolidWorks · AutoCAD · CATIA
                         </p>
                     </article>
 
@@ -226,7 +225,7 @@
                         </p>
                     </article>
 
-                    
+
                     <article>
                         <h3>Technical Communication &amp; Visualization</h3>
 
@@ -254,11 +253,11 @@
                  SELECTED ENGINEERING PROJECTS
             ========================================== -->
 
+            <!-- SELECTED PROJECTS -->
+
             <section class="section" id="projects">
 
-                <p class="eyebrow">Research &amp; development</p>
-
-                <h2>Selected engineering projects</h2>
+                <h2>Selected Projects</h2>
 
                 <p class="section-intro">
                     From robotic architecture and computational design
@@ -268,136 +267,267 @@
                 <div class="projects">
 
 
-                    <!-- Project 1: MR-Guided Surgical Robotics -->
+                    
+                <!-- Project 1: MR-Conditional Surgical Robot Development -->
+
+                <article class="project">
+
+                    <div class="thumb">
+                        <img src="images/PPT_Benchtop.png"
+                            alt="MR-conditional surgical robotic system">
+                    </div>
+
+                    <div class="project-body">
+
+                        <p class="tags">
+                            Mechanical design · Prototyping ·
+                            Pneumatic actuation · Robotic control
+                        </p>
+
+                        <h3>MR-Conditional Surgical Robot Development</h3>
+
+                        <p>
+                            Conventional straight surgical instruments limit
+                            access to curved anatomical structures. To address
+                            this challenge, our team developed a compact,
+                            pneumatically actuated robotic system capable of
+                            deploying curved surgical instruments entirely
+                            within an MRI scanner.
+                        </p>
+
+                        <p>
+                            I <strong>designed and fabricated</strong> the
+                            remote-center-of-motion (RCM) robotic arm and
+                            lockable six-degree-of-freedom positioning platform
+                            and collaborated on the development of the
+                            concentric tube actuation unit. I also
+                            <strong>co-developed the closed-loop robot control
+                            software in Simulink</strong>, integrating pneumatic
+                            actuation with optical encoder feedback.
+                        </p>
+
+                        <p>
+                            I jointly designed, conducted, and analyzed benchtop
+                            and MRI-guided phantom experiments to characterize
+                            robotic performance and anatomical access.
+                            Our system achieved an average
+                            <strong>hippocampal cannulation of 83.5%</strong>
+                            in phantom experiments, compared with reported
+                            clinical averages of 50–60% for conventional
+                            straight-trajectory approaches.
+                        </p>
+
+                        <a href="https://arxiv.org/abs/2609.13572"
+                        target="_blank"
+                        rel="noopener">
+                            Research preprint ↗
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Project 2: Image-Guided Surgical Planning & Navigation -->
+
+                <article class="project">
+
+                    <div class="thumb">
+                        <img src="images/WF_3DSlicer.png"
+                            alt="Image-guided surgical planning software">
+                    </div>
+
+                    <div class="project-body">
+
+                        <p class="tags">
+                            Python · 3D Slicer · Algorithm development ·
+                            GUI design · Medical imaging
+                        </p>
+
+                        <h3>Image-Guided Surgical Planning &amp; Navigation</h3>
+
+                        <p>
+                            I designed and developed
+                            <strong>custom Python modules in 3D Slicer</strong>
+                            to support MRI-guided robotic neurosurgery.
+                            The software integrates medical image processing,
+                            segmentation, image registration, trajectory
+                            planning and optimization, robotic guidance,
+                            and real-time treatment monitoring.
+                        </p>
+
+                        <p>
+                            I developed both the underlying
+                            <strong>algorithms and graphical user
+                            interfaces (GUIs)</strong>, connecting
+                            patient-specific anatomy with robotic hardware
+                            to enable anatomy-conforming trajectory planning,
+                            image-guided instrument placement, and real-time
+                            visualization of temperature and thermal dose
+                            during laser ablation.
+                        </p>
+
+                        <p>
+                            The software was integrated with our
+                            MR-conditional robotic system and used in
+                            MRI-guided phantom and cadaver experiments.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                   
+                    <!-- Project 3: Preclinical Evaluation of Robotic Laser Therapy -->
 
                     <article class="project">
 
                         <div class="thumb">
-                            <img src="images/mri_robot/Fig1.png"
-                                 alt="MR-guided robotic system">
+                            <img src="images/WF_Workflow.png"
+                                alt="MRI-guided robotic surgical workflow">
                         </div>
 
                         <div class="project-body">
 
                             <p class="tags">
-                                Robotic design · Medical technology
+                                Systems engineering · Image-guided surgery ·
+                                Clinical collaboration · Project leadership ·
+                                Experimental validation
                             </p>
 
-                            <h3>MR-Guided Surgical Robotics</h3>
+                            <h3>Preclinical Evaluation of Robotic Laser Therapy</h3>
 
                             <p>
-                                Development and experimental validation
-                                of a compact six-degree-of-freedom
-                                robotic system for curved-trajectory
-                                neurosurgery. The system achieved 83.5%
-                                mean hippocampal cannulation in MRI-guided
-                                experiments, compared with reported
-                                clinical averages of 50–60%.
+                                Building on our MR-conditional robotic system,
+                                I investigated the feasibility of curved-trajectory
+                                laser ablation for epilepsy treatment through a
+                                natural opening in the skull base, eliminating
+                                the need for a cranial burr hole.
                             </p>
 
-                            <a href="https://arxiv.org/abs/2609.13572">
-                                Research preprint ↗
-                            </a>
+                            <p>
+                                I <strong>developed and integrated a complete
+                                interventional workflow</strong> combining
+                                fluoroscopy-guided instrument placement, robotic
+                                hardware, surgical planning software, MRI-guided
+                                instrument deployment, clinical laser hardware,
+                                and real-time MR thermometry.
+                            </p>
+
+                            <p>
+                                I <strong>led the experimental planning,
+                                coordination, execution, and data analysis</strong>
+                                of two human cadaver studies, working with an
+                                interdisciplinary team of engineers, clinicians,
+                                and imaging specialists. The experiments achieved
+                                an average <strong>hippocampal cannulation of
+                                69.2% and thermal dose coverage of 64.4%</strong>,
+                                demonstrating the feasibility of the proposed
+                                intervention and advancing the technology toward
+                                clinical translation.
+                            </p>
+
+                            <p class="status">First-author manuscript in review</p>
+
+                        </div>
+
+                    </article>
+
+                    
+                    <!-- Project 4: Joint Optimization of Parallel and Continuum Robots -->
+
+                    <article class="project">
+
+                        <div class="thumb">
+                            <img src="images/Parallel_SysConcept_V5.png"
+                                alt="Joint optimization of parallel and concentric tube robots">
+                        </div>
+
+                        <div class="project-body">
+
+                            <p class="tags">
+                                MATLAB · Robot kinematics · Algorithm development ·
+                                Multi-objective optimization · Product development
+                            </p>
+
+                            <h3>Joint Optimization of Parallel and Continuum Robots</h3>
+
+                            <p>
+                                I developed a <strong>computational design framework
+                                that jointly optimizes a parallel robot and a
+                                concentric tube robot</strong> for MRI-guided
+                                neurosurgery. Rather than designing the two robots
+                                independently, the framework accounts for their
+                                coupled kinematic performance as an integrated
+                                robotic system.
+                            </p>
+
+                            <p>
+                                Using intracerebral hemorrhage evacuation as a
+                                representative application, I implemented
+                                <strong>kinematic models and multi-objective
+                                genetic algorithms in MATLAB</strong> to maximize
+                                anatomical reachability while minimizing robot size
+                                and satisfying anatomical, spatial, and elastic
+                                stability constraints.
+                            </p>
+
+                            <p>
+                                To investigate <strong>clinical translation and
+                                commercialization potential</strong>, I evaluated
+                                three design strategies across a patient population,
+                                ranging from fully patient-specific to fully shared
+                                hardware. The results demonstrate the potential to
+                                standardize robotic hardware while maintaining high
+                                anatomical reachability, potentially reducing
+                                customization requirements and manufacturing
+                                complexity.
+                            </p>
 
                         </div>
 
                     </article>
 
 
-                    <!-- Project 2: Preclinical System Validation -->
+
+                
+                    <!-- Project 5: Directional Robotic Laser Ablation -->
 
                     <article class="project">
 
                         <div class="thumb">
-                            <img src="images/mri_robot/WF_Workflow.png"
-                                 alt="Preclinical robotic workflow">
+                            <img src="images/sidefire_v1.png"
+                                alt="Directional robotic laser ablation results">
                         </div>
 
                         <div class="project-body">
 
                             <p class="tags">
-                                System integration · Preclinical testing
+                                Medical device development · Thermal therapy ·
+                                Treatment planning · Experimental validation
                             </p>
 
-                            <h3>Preclinical System Validation</h3>
+                            <h3>Directional Robotic Laser Ablation</h3>
 
                             <p>
-                                First-author research evaluating an
-                                end-to-end MR-guided robotic laser
-                                therapy workflow in human cadavers,
-                                integrating robotic technology and
-                                imaging in collaboration with clinical
-                                stakeholders.
+                                To improve thermal treatment coverage of complex
+                                anatomical structures, our team integrated a
+                                <strong>directional laser probe with our
+                                MR-conditional robotic system</strong>.
+                                Combining curved instrument trajectories with
+                                directional energy delivery enables thermal
+                                ablation to more closely conform to the target
+                                anatomy.
                             </p>
-
-                            <p class="status">Manuscript in review</p>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- Project 3: Robotic Design Optimization -->
-
-                    <article class="project">
-
-                        <div class="thumb">
-                            <img src="images/mri_robot/bGM_Fig1.jpg"
-                                 alt="Curved trajectory planning for brain tumors">
-                        </div>
-
-                        <div class="project-body">
-
-                            <p class="tags">
-                                Kinematics · Computational optimization
-                            </p>
-
-                            <h3>
-                                Robotic Design &amp; Trajectory Optimization
-                            </h3>
 
                             <p>
-                                Computational design and planning for
-                                anatomically constrained robotic
-                                interventions, including parallel and
-                                concentric tube robot architectures.
-                                Collaborative work investigates conformal
-                                ablation of complex brain tumors from
-                                a single cranial access point.
-                            </p>
-
-                            <p class="status">Research in progress</p>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- Project 4: Integrated Robotic Laser Therapy -->
-
-                    <article class="project">
-
-                        <div class="thumb">
-                            <img src="images/mri_robot/BenchtopResults2.png"
-                                 alt="Experimental robotic ablation results">
-                        </div>
-
-                        <div class="project-body">
-
-                            <p class="tags">
-                                Thermal therapy · Experimental validation
-                            </p>
-
-                            <h3>Integrated Robotic Laser Therapy</h3>
-
-                            <p>
-                                Integration of a directional laser probe
-                                and real-time MR thermometry with a
-                                curved-trajectory robotic system.
-                                Collaborative experiments achieved 84.2%
-                                mean hippocampal ablation coverage in
-                                tissue-mimicking phantoms, compared with
-                                a reported clinical average of 56%.
+                                We evaluated the system in tissue-mimicking
+                                phantoms using real-time MR thermometry,
+                                achieving an average <strong>hippocampal ablation
+                                coverage of 84.2%</strong>, compared with a
+                                reported clinical average of 56% for conventional
+                                laser ablation.
                             </p>
 
                             <p class="status">Manuscript in preparation</p>
@@ -406,7 +536,7 @@
 
                     </article>
 
-                </div>
+                </div> <!-- End of projects -->
 
             </section>
 

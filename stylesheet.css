@@ -301,58 +301,90 @@ h3 {
 
 
 
+
 /* =========================================
    SELECTED ENGINEERING PROJECTS
 ========================================== */
 
 .projects {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
+    display: flex;
+    flex-direction: column;
     margin-top: 25px;
 }
 
 
-/* Individual project cards */
+/* Individual project rows */
 
 .project {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    overflow: hidden;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+    gap: 36px;
+    padding: 36px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.project:first-child {
+    padding-top: 12px;
+}
+
+.project:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+
+/* Alternate image and text placement */
+
+.project:nth-child(even) {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+}
+
+.project:nth-child(even) .thumb {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.project:nth-child(even) .project-body {
+    grid-column: 1;
+    grid-row: 1;
 }
 
 
 /* Project images */
 
 .thumb {
-    aspect-ratio: 16 / 9;
-    background: #ffffff;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-bottom: 1px solid var(--border);
+    min-width: 0;
 }
 
 .thumb img {
+    display: block;
     width: 100%;
-    height: 100%;
+    height: auto;
     object-fit: contain;
+    border-radius: 4px;
 }
 
 
 /* Project descriptions */
 
 .project-body {
-    padding: 22px;
+    min-width: 0;
+    padding: 0;
 }
 
-.project p {
-    margin: 0 0 12px;
+.project-body h3 {
+    font-size: 23px;
+    margin: 0 0 14px;
 }
 
 .project-body p {
     font-size: 15px;
+    line-height: 1.65;
+    margin: 0 0 12px;
 }
 
 
@@ -372,6 +404,7 @@ h3 {
     font-size: 14px;
     font-weight: 600;
 }
+
 
 
 /* =========================================
@@ -458,11 +491,32 @@ footer strong {
     }
 
 
+
     /* Selected Projects */
 
-    .projects {
+    .project,
+    .project:nth-child(even) {
         grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 28px 0;
     }
+
+    .project .thumb,
+    .project:nth-child(even) .thumb {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .project .project-body,
+    .project:nth-child(even) .project-body {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .project-body h3 {
+        font-size: 21px;
+    }
+
 
 
     /* Typography */
