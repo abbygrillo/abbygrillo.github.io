@@ -1,18 +1,679 @@
-<!doctype html>
-<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Abby Grillo — Robotics and Mechanical Engineer specializing in robotic systems, mechanical design and medical technology."><title>Abby Grillo | Robotics & Mechanical Engineer</title><link rel="stylesheet" href="stylesheet.css"><script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='dark'?'dark':'light'}catch(e){}</script></head><body><div class="wrap">
-<nav class="topbar"><a class="brand" href="#home">Abby Grillo</a><div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="data/resume test 1.pdf" target="_blank" rel="noopener">Résumé</a><button id="tt" class="theme-toggle" aria-label="Switch color theme">☾</button></div></nav>
-<main id="home"><section class="hero" id="about"><div><p class="eyebrow">Robotics &amp; Mechanical Engineer</p><h1>Abby Grillo</h1><p class="lead">Developing robotic systems at the intersection of mechanical engineering, robotics, and medicine.</p><p>I am a doctoral researcher in mechanical engineering at Vanderbilt University, specializing in robotic system development, computational design, optimization, and experimental validation. My research focuses on integrating MR-conditional robotic technologies to improve anatomical access and treatment coverage in minimally invasive neurosurgery.</p><p>I hold a B.S. in Mechanical Engineering from Purdue University and am pursuing industry opportunities in robotics, medical technology, and engineering R&amp;D.</p><div class="actions"><a class="button primary" href="data/resume test 1.pdf" target="_blank" rel="noopener">View résumé</a><a class="button" href="mailto:abby.m.grillo@vanderbilt.edu">Email me</a><a href="https://www.linkedin.com/in/abby-grillo">LinkedIn ↗</a></div></div><div class="portrait"><img src="images/headshot.jpg" alt="Abby Grillo" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><span hidden>Headshot coming soon</span></div></section>
-<section class="section"><p class="eyebrow">Engineering capabilities</p><h2>Technical expertise</h2><div class="expertise"><article><h3>Mechanical design</h3><p>Robotic mechanisms, design constraints, and physical system development.</p></article><article><h3>Robotics</h3><p>Parallel and continuum robotics, kinematics, and curved-trajectory systems.</p></article><article><h3>Modeling &amp; optimization</h3><p>Computational design, trajectory planning, and engineering trade-off analysis.</p></article><article><h3>Integration &amp; validation</h3><p>Image-guided systems, experimental evaluation, and preclinical workflows.</p></article></div></section>
-<section class="section" id="projects"><p class="eyebrow">Research &amp; development</p><h2>Selected engineering projects</h2><p class="section-intro">From robotic architecture and computational design to integrated systems and preclinical evaluation.</p><div class="projects">
-<article class="project"><div class="thumb"><img src="images/mri_robot/Fig1.png" alt="MR-guided robotic system"></div><div class="project-body"><p class="tags">Robotic design · Medical technology</p><h3>MR-Guided Surgical Robotics</h3><p>Development and experimental validation of a compact six-degree-of-freedom robotic system for curved-trajectory neurosurgery. The system achieved 83.5% mean hippocampal cannulation in MRI-guided experiments, compared with reported clinical averages of 50–60%.</p><a href="https://arxiv.org/abs/2609.13572">Research preprint ↗</a></div></article>
-<article class="project"><div class="thumb"><img src="images/mri_robot/WF_Workflow.png" alt="Preclinical robotic workflow"></div><div class="project-body"><p class="tags">System integration · Preclinical testing</p><h3>Preclinical System Validation</h3><p>First-author research evaluating an end-to-end MR-guided robotic laser therapy workflow in human cadavers, integrating robotic technology and imaging in collaboration with clinical stakeholders.</p><p class="status">Manuscript in review</p></div></article>
-<article class="project"><div class="thumb"><img src="images/mri_robot/bGM_Fig1.jpg" alt="Curved trajectory planning for brain tumors"></div><div class="project-body"><p class="tags">Kinematics · Computational optimization</p><h3>Robotic Design &amp; Trajectory Optimization</h3><p>Computational design and planning for anatomically constrained robotic interventions, including parallel and concentric tube robot architectures. Collaborative work investigates conformal ablation of complex brain tumors from a single cranial access point.</p><p class="status">Research in progress</p></div></article>
-<article class="project"><div class="thumb"><img src="images/mri_robot/BenchtopResults2.png" alt="Experimental robotic ablation results"></div><div class="project-body"><p class="tags">Thermal therapy · Experimental validation</p><h3>Integrated Robotic Laser Therapy</h3><p>Integration of a directional laser probe and real-time MR thermometry with a curved-trajectory robotic system. Collaborative experiments achieved 84.2% mean hippocampal ablation coverage in tissue-mimicking phantoms, compared with a reported clinical average of 56%.</p><p class="status">Manuscript in preparation</p></div></article>
-</div></section>
-<section class="section" id="publications"><p class="eyebrow">Scholarly work</p><h2>Publications &amp; patents</h2><div class="pubs">
-<article class="publication"><span class="title">An MRI-Guided Robotic System to Improve Hippocampal Access for Epilepsy Interventions</span><br/> John E. Peters, <strong>Abby M. Grillo</strong>, Mahshid Mansouri, Daniel S. Esser, Sarah Garrow, Nithin S. Kumar, William A. Grissom, Dario J. Englot, Joseph S. Neimat, Robert J. Webster III, Eric J. Barth <br/><em class="tags">Annals of Biomedical Engineering. In review.</em> <br/><a href="https://arxiv.org/abs/2609.13572" rel="noopener" target="_blank">Paper</a> </article>
-<article class="publication"><span class="title">Conforming to Curvature: Improving Hippocampal Ablation Coverage with Robotic, Curvilinear, Directional MRgLITT</span><br/> John E. Peters, Nithin S. Kumar, <strong>Abby Grillo</strong>, Mahshid Mansouri, Saikat Sengupta, Sarah Garrow, Kerrin Sunshine, William A. Grissom, Robert J. Webster III, Eric J. Barth <br/><em class="tags">IEEE Transactions on Biomedical Engineering. In preparation.</em> </article>
-<article class="publication"><span class="title">Optimization of Nonlinear Trajectories for Robotic Treatment of Butterfly Gliomas</span><br/> <div>John E. Peters, <strong>Abby M. Grillo</strong>, Nithin S. Kumar, Mahshid Mansouri, Brian J. Williams, Joseph S. Neimat, Eric J. Barth</div> <em class="tags">Operative Neurosurgery. In preparation.</em> </article>
-<article class="publication"><span class="title">MR-Guided Robotic Transforaminal Laser Interstitial Thermal Therapy for Epilepsy: Initial In-Scanner Cadaver Experience</span><br/> <strong>Abby Grillo</strong>, John E. Peters, Mahshid Mansouri, Sarah Garrow, Kerrin Sunshine, Michael Staudt, Anuj Sharma, William A. Grissom, Eric J. Barth, Robert J. Webster III <br/><em class="tags">IEEE Transactions on Biomedical Engineering. In review.</em> </article>
-<article class="publication"><span class="title">Robotic Surgical System, Apparatus, and Method</span><br/> John E. Peters, Daniel Solomon Esser, Eric John Barth, Robert James Webster, <strong>Abby M. Grillo</strong> <br/><em class="tags">U.S. Patent Application Publication US20260000870A1, Jan. 1, 2026.</em> <br/><a href="https://patents.google.com/patent/US20260000870A1/en?oq=US20260000870A1" rel="noopener" target="_blank">Patent</a></article>
-</div></section></main><footer><div><strong>Abby Grillo</strong><br>Robotics &amp; Mechanical Engineer</div><div><a href="mailto:abby.m.grillo@vanderbilt.edu">Email</a> · <a href="https://www.linkedin.com/in/abby-grillo">LinkedIn</a><br><small>Original layout inspired by <a href="https://jonbarron.info/">Jon Barron</a>.</small></div></footer></div><script>const b=document.getElementById('tt'),r=document.documentElement;function sync(){const dark=r.dataset.theme==='dark';b.textContent=dark?'☀':'☾';b.setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme')}sync();b.onclick=()=>{r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}sync()};</script></body></html>
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="Abby Grillo — Robotics and Mechanical Engineer specializing
+          in robotic systems, mechanical design, and medical devices.">
+
+    <title>Abby Grillo | Robotics & Mechanical Engineer</title>
+
+    <link rel="stylesheet" href="stylesheet.css">
+
+    <script>
+        try {
+            document.documentElement.dataset.theme =
+                localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
+        } catch (e) {}
+    </script>
+</head>
+
+<body>
+    <div class="wrap">
+
+        <!-- =========================================
+             NAVIGATION
+        ========================================== -->
+
+        <nav class="topbar">
+
+            <a class="brand" href="#home">Abby Grillo</a>
+
+            <div class="navlinks">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#publications">Publications</a>
+
+                <a href="data/resume test 1.pdf"
+                   target="_blank"
+                   rel="noopener">
+                    Résumé
+                </a>
+
+                <button id="tt"
+                        class="theme-toggle"
+                        aria-label="Switch color theme">
+                    ☾
+                </button>
+            </div>
+
+        </nav>
+
+        <main id="home">
+
+            <!-- =========================================
+                 ABOUT ME
+            ========================================== -->
+
+            <section class="hero" id="about">
+
+                <div>
+
+                    <p class="eyebrow">
+                        Robotics &amp; Mechanical Engineer
+                    </p>
+
+                    <h1>Abby Grillo</h1>
+
+                    
+                    <p>
+                        I'm a <strong>robotics and mechanical engineer</strong>
+                        with experience taking robotic systems from concept
+                        and design through prototyping, integration,
+                        and experimental validation. I'm currently
+                        completing my <strong>Ph.D. in Mechanical Engineering
+                        at Vanderbilt University</strong>, where I have developed
+                        robotic systems for minimally invasive neurosurgery.
+                        Prior to Vanderbilt, I earned my B.S. in Mechanical
+                        Engineering from Purdue University.
+                    </p>
+
+                    <p>
+                        My technical background spans both
+                        <strong>hardware and software development</strong>,
+                        including mechanical design, robot kinematics and control,
+                        computational modeling, algorithm development,
+                        design optimization, and system integration.
+                        I enjoy both the computational and hands-on aspects
+                        of engineering, bringing hardware and software
+                        together to build functional robotic systems.
+                    </p>
+
+                    <p>
+                        I'm especially interested in
+                        <strong>surgical robotics and medical devices</strong>,
+                        but I also enjoy tackling complex engineering problems
+                        that require a combination of mechanical design,
+                        software development, and systems engineering.
+                    </p>
+
+
+                    <!-- Contact and résumé links -->
+
+                    <div class="actions">
+
+                        <a class="button primary"
+                           href="data/resume test 1.pdf"
+                           target="_blank"
+                           rel="noopener">
+                            View résumé
+                        </a>
+
+                        <a class="button"
+                           href="mailto:abby.m.grillo@vanderbilt.edu">
+                            Email me
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/abby-grillo">
+                            LinkedIn ↗
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Professional headshot -->
+
+                <div class="portrait">
+
+                    <img src="images/Headshot_OR.JPG"
+                         alt="Abby Grillo"
+                         onerror="this.hidden=true;
+                                  this.nextElementSibling.hidden=false">
+
+                    <!-- <span hidden>Headshot coming soon</span> -->
+
+
+                </div>
+
+            </section>
+
+
+            
+            <!-- TECHNICAL EXPERTISE -->
+
+            <section class="section" id="expertise">
+
+                <h2>Technical Expertise</h2>
+
+                <div class="expertise">
+
+                    <article>
+                        <h3>Mechanical Design &amp; Prototyping</h3>
+
+                        <p>
+                            3D CAD, mechanism design, finite element analysis,
+                            pneumatic actuation, additive manufacturing,
+                            laser cutting, and basic machining.
+                        </p>
+
+                        <p class="tools">
+                            SolidWorks · ANSYS · AutoCAD · CATIA
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Robotics &amp; Control</h3>
+
+                        <p>
+                            Parallel and continuum robotics, forward and
+                            inverse kinematics, trajectory planning,
+                            closed-loop control, and sensor feedback.
+                        </p>
+
+                        <p class="tools">
+                            MATLAB · Simulink
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>Software &amp; Computational Engineering</h3>
+
+                        <p>
+                            Software development, numerical modeling,
+                            algorithm development, multi-objective
+                            optimization, and workspace analysis.
+                        </p>
+
+                        <p class="tools">
+                            Python · MATLAB · C
+                        </p>
+                    </article>
+
+                    <article>
+                        <h3>System Integration &amp; Experimental Validation</h3>
+
+                        <p>
+                            Hardware and software integration, experimental
+                            design, instrumentation, performance
+                            characterization, and benchtop and preclinical
+                            testing.
+                        </p>
+
+                        <p class="tools">
+                            Optical tracking · Electromagnetic sensing ·
+                            Force/torque sensing
+                        </p>
+                    </article>
+
+
+                    <article>
+                        <h3>Image-Guided Surgery &amp; Medical Robotics</h3>
+
+                        <p>
+                            MR-conditional robotic design, medical image
+                            processing, image segmentation, image registration,
+                            surgical planning, intraoperative image guidance,
+                            MR thermometry, and clinical workflow development.
+                        </p>
+
+                        <p class="tools">
+                            3D Slicer · MRI · Fluoroscopy
+                        </p>
+                    </article>
+
+                    
+                    <article>
+                        <h3>Technical Communication &amp; Visualization</h3>
+
+                        <p>
+                            Technical writing, research presentations,
+                            interdisciplinary communication with engineers,
+                            clinicians, and imaging specialists, scientific
+                            illustration, engineering data visualization,
+                            and video editing.
+                        </p>
+
+                        <p class="tools">
+                            Adobe Illustrator · Adobe Photoshop · Final Cut Pro
+                        </p>
+                    </article>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =========================================
+                 SELECTED ENGINEERING PROJECTS
+            ========================================== -->
+
+            <section class="section" id="projects">
+
+                <p class="eyebrow">Research &amp; development</p>
+
+                <h2>Selected engineering projects</h2>
+
+                <p class="section-intro">
+                    From robotic architecture and computational design
+                    to integrated systems and preclinical evaluation.
+                </p>
+
+                <div class="projects">
+
+
+                    <!-- Project 1: MR-Guided Surgical Robotics -->
+
+                    <article class="project">
+
+                        <div class="thumb">
+                            <img src="images/mri_robot/Fig1.png"
+                                 alt="MR-guided robotic system">
+                        </div>
+
+                        <div class="project-body">
+
+                            <p class="tags">
+                                Robotic design · Medical technology
+                            </p>
+
+                            <h3>MR-Guided Surgical Robotics</h3>
+
+                            <p>
+                                Development and experimental validation
+                                of a compact six-degree-of-freedom
+                                robotic system for curved-trajectory
+                                neurosurgery. The system achieved 83.5%
+                                mean hippocampal cannulation in MRI-guided
+                                experiments, compared with reported
+                                clinical averages of 50–60%.
+                            </p>
+
+                            <a href="https://arxiv.org/abs/2609.13572">
+                                Research preprint ↗
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 2: Preclinical System Validation -->
+
+                    <article class="project">
+
+                        <div class="thumb">
+                            <img src="images/mri_robot/WF_Workflow.png"
+                                 alt="Preclinical robotic workflow">
+                        </div>
+
+                        <div class="project-body">
+
+                            <p class="tags">
+                                System integration · Preclinical testing
+                            </p>
+
+                            <h3>Preclinical System Validation</h3>
+
+                            <p>
+                                First-author research evaluating an
+                                end-to-end MR-guided robotic laser
+                                therapy workflow in human cadavers,
+                                integrating robotic technology and
+                                imaging in collaboration with clinical
+                                stakeholders.
+                            </p>
+
+                            <p class="status">Manuscript in review</p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 3: Robotic Design Optimization -->
+
+                    <article class="project">
+
+                        <div class="thumb">
+                            <img src="images/mri_robot/bGM_Fig1.jpg"
+                                 alt="Curved trajectory planning for brain tumors">
+                        </div>
+
+                        <div class="project-body">
+
+                            <p class="tags">
+                                Kinematics · Computational optimization
+                            </p>
+
+                            <h3>
+                                Robotic Design &amp; Trajectory Optimization
+                            </h3>
+
+                            <p>
+                                Computational design and planning for
+                                anatomically constrained robotic
+                                interventions, including parallel and
+                                concentric tube robot architectures.
+                                Collaborative work investigates conformal
+                                ablation of complex brain tumors from
+                                a single cranial access point.
+                            </p>
+
+                            <p class="status">Research in progress</p>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 4: Integrated Robotic Laser Therapy -->
+
+                    <article class="project">
+
+                        <div class="thumb">
+                            <img src="images/mri_robot/BenchtopResults2.png"
+                                 alt="Experimental robotic ablation results">
+                        </div>
+
+                        <div class="project-body">
+
+                            <p class="tags">
+                                Thermal therapy · Experimental validation
+                            </p>
+
+                            <h3>Integrated Robotic Laser Therapy</h3>
+
+                            <p>
+                                Integration of a directional laser probe
+                                and real-time MR thermometry with a
+                                curved-trajectory robotic system.
+                                Collaborative experiments achieved 84.2%
+                                mean hippocampal ablation coverage in
+                                tissue-mimicking phantoms, compared with
+                                a reported clinical average of 56%.
+                            </p>
+
+                            <p class="status">Manuscript in preparation</p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================================
+                 PUBLICATIONS AND PATENTS
+            ========================================== -->
+
+            <section class="section" id="publications">
+
+                <p class="eyebrow">Scholarly work</p>
+
+                <h2>Publications &amp; patents</h2>
+
+                <div class="pubs">
+
+
+                    <!-- Publication 1 -->
+
+                    <article class="publication">
+
+                        <span class="title">
+                            An MRI-Guided Robotic System to Improve
+                            Hippocampal Access for Epilepsy Interventions
+                        </span>
+
+                        <br>
+
+                        John E. Peters,
+                        <strong>Abby M. Grillo</strong>,
+                        Mahshid Mansouri,
+                        Daniel S. Esser,
+                        Sarah Garrow,
+                        Nithin S. Kumar,
+                        William A. Grissom,
+                        Dario J. Englot,
+                        Joseph S. Neimat,
+                        Robert J. Webster III,
+                        Eric J. Barth
+
+                        <br>
+
+                        <em class="tags">
+                            Annals of Biomedical Engineering. In review.
+                        </em>
+
+                        <br>
+
+                        <a href="https://arxiv.org/abs/2609.13572"
+                           rel="noopener"
+                           target="_blank">
+                            Paper
+                        </a>
+
+                    </article>
+
+
+                    <!-- Publication 2 -->
+
+                    <article class="publication">
+
+                        <span class="title">
+                            Conforming to Curvature: Improving Hippocampal
+                            Ablation Coverage with Robotic, Curvilinear,
+                            Directional MRgLITT
+                        </span>
+
+                        <br>
+
+                        John E. Peters,
+                        Nithin S. Kumar,
+                        <strong>Abby Grillo</strong>,
+                        Mahshid Mansouri,
+                        Saikat Sengupta,
+                        Sarah Garrow,
+                        Kerrin Sunshine,
+                        William A. Grissom,
+                        Robert J. Webster III,
+                        Eric J. Barth
+
+                        <br>
+
+                        <em class="tags">
+                            IEEE Transactions on Biomedical Engineering.
+                            In preparation.
+                        </em>
+
+                    </article>
+
+
+                    <!-- Publication 3 -->
+
+                    <article class="publication">
+
+                        <span class="title">
+                            Optimization of Nonlinear Trajectories
+                            for Robotic Treatment of Butterfly Gliomas
+                        </span>
+
+                        <br>
+
+                        <div>
+                            John E. Peters,
+                            <strong>Abby M. Grillo</strong>,
+                            Nithin S. Kumar,
+                            Mahshid Mansouri,
+                            Brian J. Williams,
+                            Joseph S. Neimat,
+                            Eric J. Barth
+                        </div>
+
+                        <em class="tags">
+                            Operative Neurosurgery. In preparation.
+                        </em>
+
+                    </article>
+
+
+                    <!-- Publication 4 -->
+
+                    <article class="publication">
+
+                        <span class="title">
+                            MR-Guided Robotic Transforaminal Laser
+                            Interstitial Thermal Therapy for Epilepsy:
+                            Initial In-Scanner Cadaver Experience
+                        </span>
+
+                        <br>
+
+                        <strong>Abby Grillo</strong>,
+                        John E. Peters,
+                        Mahshid Mansouri,
+                        Sarah Garrow,
+                        Kerrin Sunshine,
+                        Michael Staudt,
+                        Anuj Sharma,
+                        William A. Grissom,
+                        Eric J. Barth,
+                        Robert J. Webster III
+
+                        <br>
+
+                        <em class="tags">
+                            IEEE Transactions on Biomedical Engineering.
+                            In review.
+                        </em>
+
+                    </article>
+
+
+                    <!-- Patent application -->
+
+                    <article class="publication">
+
+                        <span class="title">
+                            Robotic Surgical System, Apparatus, and Method
+                        </span>
+
+                        <br>
+
+                        John E. Peters,
+                        Daniel Solomon Esser,
+                        Eric John Barth,
+                        Robert James Webster,
+                        <strong>Abby M. Grillo</strong>
+
+                        <br>
+
+                        <em class="tags">
+                            U.S. Patent Application Publication
+                            US20260000870A1, Jan. 1, 2026.
+                        </em>
+
+                        <br>
+
+                        <a href="https://patents.google.com/patent/US20260000870A1/en?oq=US20260000870A1"
+                           rel="noopener"
+                           target="_blank">
+                            Patent
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- =========================================
+             FOOTER
+        ========================================== -->
+
+        <footer>
+
+            <div>
+                <strong>Abby Grillo</strong>
+                <br>
+                Robotics &amp; Mechanical Engineer
+            </div>
+
+            <div>
+
+                <a href="mailto:abby.m.grillo@vanderbilt.edu">
+                    Email
+                </a>
+
+                ·
+
+                <a href="https://www.linkedin.com/in/abby-grillo">
+                    LinkedIn
+                </a>
+
+                <br>
+
+                <small>
+                    Original layout inspired by
+                    <a href="https://jonbarron.info/">Jon Barron</a>.
+                </small>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+
+    <!-- =========================================
+         LIGHT / DARK MODE
+    ========================================== -->
+
+    <script>
+
+        const b = document.getElementById('tt');
+        const r = document.documentElement;
+
+        function sync() {
+
+            const dark = r.dataset.theme === 'dark';
+
+            b.textContent = dark ? '☀' : '☾';
+
+            b.setAttribute(
+                'aria-label',
+                dark ? 'Switch to light theme' : 'Switch to dark theme'
+            );
+
+        }
+
+        sync();
+
+        b.onclick = () => {
+
+            r.dataset.theme =
+                r.dataset.theme === 'dark' ? 'light' : 'dark';
+
+            try {
+                localStorage.setItem('theme', r.dataset.theme);
+            } catch (e) {}
+
+            sync();
+
+        };
+
+    </script>
+
+</body>
+</html>

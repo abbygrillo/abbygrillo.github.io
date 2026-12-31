@@ -1,3 +1,494 @@
-:root{color-scheme:light;--bg:#f8f5ee;--surface:#fffcf7;--text:#30383f;--heading:#203c56;--muted:#526578;--link:#315e83;--box:#e3ebf3;--border:#d5dce1;--button:#203c56;--button-text:#fff}
-html[data-theme="dark"]{color-scheme:dark;--bg:#152330;--surface:#1d3040;--text:#e0e7ec;--heading:#f1eee5;--muted:#b0c2d2;--link:#a8cbed;--box:#253d50;--border:#3a5062;--button:#c0d8ec;--button-text:#152330}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:16px;line-height:1.65}a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible{outline:3px solid var(--link);outline-offset:4px}.wrap{max-width:1120px;margin:auto;padding:0 32px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;border-bottom:1px solid var(--border)}.brand{font-family:Georgia,serif;font-size:21px;font-weight:bold;color:var(--heading)}.navlinks{display:flex;align-items:center;gap:22px;font-size:14px}.theme-toggle{background:none;border:0;color:var(--heading);font-size:24px;cursor:pointer;padding:0 5px}.hero{display:grid;grid-template-columns:1fr 280px;align-items:center;gap:56px;padding:64px 0 52px}.eyebrow{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--link);font-weight:700;margin:0 0 8px}h1,h2,h3{color:var(--heading);line-height:1.2}h1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:normal}h1{font-size:clamp(48px,7vw,76px);letter-spacing:-.045em;margin:0 0 18px}h2{font-size:36px;letter-spacing:-.025em;margin:0 0 20px}h3{font-size:19px;margin:0 0 10px}.lead{font-size:22px;color:var(--heading);line-height:1.45}.portrait{aspect-ratio:4/5;background:var(--box);border:1px solid var(--border);border-radius:5px;display:grid;place-items:center;color:var(--muted);overflow:hidden}.portrait img{width:100%;height:100%;object-fit:cover}.actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:25px}.button{display:inline-block;border:1px solid var(--button);padding:9px 17px;border-radius:4px;font-size:14px;font-weight:600}.primary{background:var(--button);color:var(--button-text)}.section{padding:40px 0;border-top:1px solid var(--border)}.expertise{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.expertise article{background:var(--box);padding:22px;border-radius:4px}.expertise p,.project p{margin:0 0 12px}.expertise p{font-size:14px;margin:0}.section-intro{color:var(--muted);margin-top:-8px}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:25px}.project{background:var(--surface);border:1px solid var(--border);border-radius:5px;overflow:hidden}.thumb{aspect-ratio:16/9;background:#fff;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--border)}.thumb img{width:100%;height:100%;object-fit:contain}.project-body{padding:22px}.project-body p{font-size:15px}.project-body .tags,.tags,.status{color:var(--muted);font-size:13px}.project-body a{font-size:14px;font-weight:600}.publication{border-top:1px solid var(--border);padding:18px 0;font-size:14px}.publication .title{font-size:16px;font-weight:650;color:var(--heading)}footer{border-top:1px solid var(--border);padding:28px 0 40px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:14px}footer strong{color:var(--heading)}[hidden]{display:none!important}@media(max-width:760px){.wrap{padding:0 20px}.topbar{align-items:flex-start;flex-direction:column;gap:10px}.navlinks{gap:14px;flex-wrap:wrap}.hero{grid-template-columns:1fr;gap:24px;padding:36px 0}.portrait{width:min(230px,75%);grid-row:1}.projects{grid-template-columns:1fr}.expertise{grid-template-columns:1fr}h2{font-size:30px}footer{flex-direction:column}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* =========================================
+   COLOR PALETTE — LIGHT MODE
+========================================== */
+
+:root {
+    color-scheme: light;
+
+    --bg: #f8f5ee;
+    --surface: #fffcf7;
+    --text: #30383f;
+    --heading: #203c56;
+    --muted: #526578;
+    --link: #315e83;
+    --box: #e3ebf3;
+    --border: #d5dce1;
+    --button: #203c56;
+    --button-text: #ffffff;
+}
+
+
+/* =========================================
+   COLOR PALETTE — DARK MODE
+========================================== */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+
+    --bg: #152330;
+    --surface: #1d3040;
+    --text: #e0e7ec;
+    --heading: #f1eee5;
+    --muted: #b0c2d2;
+    --link: #a8cbed;
+    --box: #253d50;
+    --border: #3a5062;
+    --button: #c0d8ec;
+    --button-text: #152330;
+}
+
+
+/* =========================================
+   GLOBAL STYLES
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 24px;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, system-ui, -apple-system,
+                 BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 4px;
+}
+
+.wrap {
+    max-width: 1120px;
+    margin: auto;
+    padding: 0 32px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+
+/* =========================================
+   TYPOGRAPHY
+========================================== */
+
+h1,
+h2,
+h3 {
+    color: var(--heading);
+    line-height: 1.2;
+}
+
+h1,
+h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: normal;
+}
+
+h1 {
+    font-size: clamp(48px, 7vw, 76px);
+    letter-spacing: -0.045em;
+    margin: 0 0 18px;
+}
+
+h2 {
+    font-size: 36px;
+    letter-spacing: -0.025em;
+    margin: 0 0 20px;
+}
+
+h3 {
+    font-size: 19px;
+    margin: 0 0 10px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--link);
+    font-weight: 700;
+    margin: 0 0 8px;
+}
+
+.lead {
+    font-size: 22px;
+    color: var(--heading);
+    line-height: 1.45;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================== */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: bold;
+    color: var(--heading);
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-size: 14px;
+}
+
+.theme-toggle {
+    background: none;
+    border: 0;
+    color: var(--heading);
+    font-size: 24px;
+    cursor: pointer;
+    padding: 0 5px;
+}
+
+
+/* =========================================
+   ABOUT ME / HERO SECTION
+========================================== */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    align-items: center;
+    gap: 56px;
+    padding: 64px 0 52px;
+}
+
+
+/* Professional headshot */
+
+.portrait {
+    aspect-ratio: 4 / 5;
+    background: var(--box);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    display: grid;
+    place-items: center;
+    color: var(--muted);
+    overflow: hidden;
+}
+
+.portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   BUTTONS AND CONTACT LINKS
+========================================== */
+
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-block;
+    border: 1px solid var(--button);
+    padding: 9px 17px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.primary {
+    background: var(--button);
+    color: var(--button-text);
+}
+
+
+/* =========================================
+   GENERAL SECTION LAYOUT
+========================================== */
+
+.section {
+    padding: 40px 0;
+    border-top: 1px solid var(--border);
+}
+
+.section-intro {
+    color: var(--muted);
+    margin-top: -8px;
+}
+
+
+/* =========================================
+   TECHNICAL EXPERTISE
+========================================== */
+
+.expertise {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 24px;
+}
+
+
+/* Blue expertise boxes */
+
+.expertise article {
+    background: var(--box);
+    padding: 22px;
+    border-radius: 4px;
+}
+
+
+/* Expertise headings */
+
+.expertise h3 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+
+/* Expertise descriptions */
+
+.expertise p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 12px;
+}
+
+
+/* Software, tools, and instrumentation */
+
+.expertise .tools {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--link);
+    margin: 0;
+}
+
+
+
+
+
+/* =========================================
+   SELECTED ENGINEERING PROJECTS
+========================================== */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 25px;
+}
+
+
+/* Individual project cards */
+
+.project {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+
+/* Project images */
+
+.thumb {
+    aspect-ratio: 16 / 9;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* Project descriptions */
+
+.project-body {
+    padding: 22px;
+}
+
+.project p {
+    margin: 0 0 12px;
+}
+
+.project-body p {
+    font-size: 15px;
+}
+
+
+/* Project categories and publication status */
+
+.project-body .tags,
+.tags,
+.status {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* Project links */
+
+.project-body a {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* =========================================
+   PUBLICATIONS AND PATENTS
+========================================== */
+
+.publication {
+    border-top: 1px solid var(--border);
+    padding: 18px 0;
+    font-size: 14px;
+}
+
+.publication .title {
+    font-size: 16px;
+    font-weight: 650;
+    color: var(--heading);
+}
+
+
+/* =========================================
+   FOOTER
+========================================== */
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 0 40px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+footer strong {
+    color: var(--heading);
+}
+
+
+/* =========================================
+   RESPONSIVE LAYOUT — MOBILE
+========================================== */
+
+@media (max-width: 760px) {
+
+    /* Page margins */
+
+    .wrap {
+        padding: 0 20px;
+    }
+
+
+    /* Navigation */
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navlinks {
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+
+    /* About Me */
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 36px 0;
+    }
+
+    .portrait {
+        width: min(230px, 75%);
+        grid-row: 1;
+    }
+
+
+    /* Technical Expertise */
+
+    .expertise {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Selected Projects */
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Typography */
+
+    h2 {
+        font-size: 30px;
+    }
+
+
+    /* Footer */
+
+    footer {
+        flex-direction: column;
+    }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY — REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
